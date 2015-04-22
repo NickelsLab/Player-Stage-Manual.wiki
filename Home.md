@@ -18,7 +18,7 @@ This edition of the manual uses Stage version 4.1.1.  As there are significant d
 
 \tableofcontents
 
-[Introduction]
+[Introduction](https://github.com/NickelsLab/Player-Stage-Manual/wiki/Introduction)
 
 # \chapter{Introduction}\label{sec:Introduction}
 \plst is a robot simulation tool, it comprises of one program, \pl, which is a \emph{Hardware Abstraction Layer}. That means that it talks to the bits of hardware on the robot (like a claw or a camera) and lets you control them with your code, meaning you don't need to worry about how the various parts of the robot work. Stage is a plugin to \pl which listens to what \pl is telling it to do and turns these instructions into a simulation of your robot. It also simulates sensor data and sends this to \pl which in turn makes the sensor data available to your code.
